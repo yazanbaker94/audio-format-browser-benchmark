@@ -1,0 +1,18 @@
+{
+  "name": "audio-format-browser-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible audio format size, encoding-time, and browser-engine compatibility benchmark.",
+  "scripts": {
+    "benchmark": "node benchmark.mjs",
+    "check": "node --check benchmark.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

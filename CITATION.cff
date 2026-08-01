@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or its data, please cite it using this metadata."
+title: "Audio Format and Browser Compatibility Benchmark"
+type: dataset
+authors:
+  - family-names: Baker
+    given-names: Yazan
+date-released: 2026-08-01
+license: CC-BY-4.0
+repository-code: "https://github.com/yazanbaker94/audio-format-browser-benchmark"
+url: "https://audiofetcher.com/research/audio-format-browser-benchmark/"
+abstract: "Measured audio file size, effective bitrate, encoding time, and real fixture loading across Playwright Chromium, Firefox, and WebKit for 13 WAV, FLAC, MP3, AAC, Ogg Vorbis, and Opus variants."
+keywords:
+  - audio
+  - codecs
+  - browser compatibility
+  - ffmpeg
+  - mp3
+  - opus
+  - flac
