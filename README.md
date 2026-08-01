@@ -1,5 +1,7 @@
 # Audio Format and Browser Compatibility Benchmark
 
+[![Run benchmark](https://github.com/yazanbaker94/audio-format-browser-benchmark/actions/workflows/benchmark.yml/badge.svg)](https://github.com/yazanbaker94/audio-format-browser-benchmark/actions/workflows/benchmark.yml)
+
 A reproducible benchmark of file size, effective bitrate, encoding time, and real browser-engine fixture loading for WAV, FLAC, MP3, AAC, Ogg Vorbis, and Opus.
 
 **[Explore the interactive benchmark](https://audiofetcher.com/research/audio-format-browser-benchmark/?utm_source=github&utm_medium=referral&utm_campaign=audio_format_benchmark_2026)**
